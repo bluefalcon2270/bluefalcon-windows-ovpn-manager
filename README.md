@@ -1,60 +1,65 @@
 <div align="center">
 
-# 🔐 BlueFalcon OpenVPN Config Manager
+# 🦅 BlueFalcon OpenVPN Config Manager
 
-**A professional mini app to manage OpenVPN configs and automate logins with your username and password.**
+**A beautifully designed, dark-mode GUI to manage and update OpenVPN `.ovpn` configuration files.**
 
-![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+[![Version](https://img.shields.io/badge/Version-v2.1-007AFF?style=for-the-badge)](#)
+[![Language](https://img.shields.io/badge/Written%20in-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BlueFalcon2270)
 
-<br />
 </div>
 
-An automated desktop application designed to manage your OpenVPN (`.ovpn`) files. It allows you to monitor, inject, and remove credentials, as well as automatically rename files based on their destination server.
+<br>
 
-![alt text](<Screenshot 2026-06-23 141231.png>)
+## 📖 About
+Easily update IP addresses and ports across hundreds of OpenVPN config files simultaneously without touching the terminal. This tool provides a modern interface to search, modify, and manage your `.ovpn` files with ease.
+
+<br>
+
+## 📸 Screenshot
+![Screenshot](<Screenshot 2026-06-23 141231.png>)
+
+<br>
 
 ## 🚀 How to Use
-
-**Step 1: Download**
-* Go to the **Releases** section on the right side of this page.
-* Download the `BlueFalcon_OpenVPN_Manager.exe` file. No installation is required.
-
-**Step 2: Setup Your Folder**
-* Create a new folder anywhere on your computer.
-* Place the downloaded `.exe` file AND all your `.ovpn` config files into this exact same folder.
-
-**Step 3: Run and Manage**
-* Double-click the `.exe` file to open the app.
-* The app will automatically scan the folder and display your config files in the dashboard.
-* **To Add Login:** Check the boxes next to your files, type your Username and Password at the top, and click **＋ Inject**.
-* **To Remove Login:** Check the boxes and click **✕ Wipe**.
-* **To Rename:** Check the boxes and click **Rename to Host** to auto-rename the files based on their server IP.
+1. **Download:** Go to the **[Releases](../../releases/latest)** tab and download the latest executable.
+2. **Run:** Double-click the downloaded `.exe` file (no installation required).
+3. **Enjoy:** Select the directory containing your `.ovpn` files and update their remote configurations.
 
 <br>
 
-## 🌟 Features
-
-* **Authentication Management:** Instantly add your username and password into your `.ovpn` files so you can auto-login without typing them every time. You can also wipe them clean just as easily.
-* **Intelligent Auto-Renaming:** Automatically renames your config files based on the server they connect to, making them easy to identify.
-* **Clean and Simple Interface:** A dark-mode, modern dashboard that shows all your files, target servers, and current passwords in one clear table.
-
-<br>
-
-## 💻 For Developers
-
-If you want to edit the Python code or build the app yourself, the code is organized into three simple files (`main.py`, `gui.py`, and `core.py`). 
-
-To build your own `.exe` file, install the requirements and run this command:
-
-```cmd
-pyinstaller --noconfirm --onefile --windowed --icon="icon.ico" --name "BlueFalcon_OpenVPN_Manager" "main.py"
-```
+## ✨ Features
+- **Batch Updating:** Update remote IP addresses and ports across multiple config files at once.
+- **Dark Mode GUI:** A clean, modern interface designed for ease of use.
+- **Safe Modifications:** Safely modifies configuration lines without corrupting certificates or other settings.
 
 <br>
 
-## ✅ Supported Systems
+## 💻 Supported Systems
+| Operating System | Compatibility |
+| :--- | :---: |
+| **Windows 10** | ✅ |
+| **Windows 11** | ✅ |
 
-* **Windows 11:** Fully Supported
-* **Windows 10:** Fully Supported
+<br>
+
+## 📺 Video Tutorial
+*(A video tutorial is coming soon! Check back later for a link to the YouTube walkthrough.)*
+
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BlueFalcon2270)
+
+<br>
+
+## ☕ Support & Donate
+If you find this tool helpful and want to support its continued development, consider buying me a coffee or donating via crypto!
+
+- **Gram on ton:** `UQAQ1fZyX_EAcz0Q5z7sEfQxE0SCrVfycq5spWz0OQIOtrJl`
+- **Solana:** `CRrd7ABM8ZMLNDPvo6Jkq354FpqoUFcNmuN74ztCUcM1`
+- **Ethereum:** `0x1ec913bb2a65968945103da1734e987a9d1926d8`
+
+---
+<div align="center">
+<i>Created by BlueFalcon</i>
+</div>

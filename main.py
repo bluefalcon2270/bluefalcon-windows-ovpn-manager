@@ -1,4 +1,4 @@
-# Version: v2.0
+# Version: v2.1
 # BlueFalcon OpenVPN Config Manager - Entry Point
 
 import sys
@@ -15,7 +15,7 @@ def verify_windows_os():
         
     # Fix for Windows Taskbar Icon grouping
     try:
-        app_id = 'bluefalcon.vpnmanager.2.0'
+        app_id = 'bluefalcon.vpnmanager.2.1'
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(app_id)
     except Exception:
         pass

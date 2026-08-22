@@ -1,4 +1,4 @@
-# Version: v2.0
+# Version: v2.1
 # BlueFalcon OpenVPN Config Manager - GUI Frontend
 
 import logging
@@ -86,7 +86,7 @@ class AboutDialog(QDialog):
         
         layout = QVBoxLayout(self)
         title = QLabel(
-            "<b>BlueFalcon Config Manager</b><br>v2.0<br><br>"
+            "<b>BlueFalcon Config Manager</b><br>v2.1<br><br>"
             "Created by BlueFalcon<br><br>"
             "<a href='https://github.com/bluefalcon2270/bluefalcon-ovpn-config-manager'>GitHub Repository</a>"
         )
