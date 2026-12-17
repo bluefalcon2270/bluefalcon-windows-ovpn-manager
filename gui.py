@@ -1,5 +1,5 @@
-# Version: v2.2
-# BlueFalcon OpenVPN Config Manager - GUI Frontend
+# Version: v2.3
+# BlueFalcon Windows OpenVPN Manager - GUI Frontend
 
 import logging
 from logging.handlers import RotatingFileHandler
@@ -86,9 +86,9 @@ class AboutDialog(QDialog):
         
         layout = QVBoxLayout(self)
         title = QLabel(
-            "<b>BlueFalcon OpenVPN Config Manager</b><br>v2.2<br><br>"
+            "<b>BlueFalcon Windows OpenVPN Manager</b><br>v2.3<br><br>"
             "Created by BlueFalcon<br><br>"
-            "<a href='https://github.com/bluefalcon2270/bluefalcon-ovpn-config-manager'>GitHub Repository</a>"
+            "<a href='https://github.com/bluefalcon2270/bluefalcon-windows-ovpn-manager'>GitHub Repository</a>"
         )
         title.setAlignment(Qt.AlignmentFlag.AlignCenter)
         title.setOpenExternalLinks(True)
@@ -102,7 +102,7 @@ class AboutDialog(QDialog):
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("BlueFalcon OpenVPN Config Manager v2.2")
+        self.setWindowTitle("BlueFalcon Windows OpenVPN Manager v2.3")
         self.setMinimumSize(1000, 700)
         
         icon_path = Path(__file__).parent / "icon.ico"

@@ -1,5 +1,5 @@
 # Version: v1.6
-# BlueFalcon OpenVPN Config Manager - Core Backend
+# BlueFalcon Windows OpenVPN Manager - Core Backend
 
 import platform
 import ctypes

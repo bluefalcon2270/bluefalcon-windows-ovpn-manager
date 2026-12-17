@@ -1,7 +1,7 @@
 @echo off
 color 0B
 echo ==========================================
-echo   Building BlueFalcon OpenVPN Config Manager
+echo   Building BlueFalcon Windows OpenVPN Manager v2.3
 echo ==========================================
 echo.
 
@@ -9,7 +9,7 @@ echo Cleaning old builds...
 if exist "build" rmdir /s /q "build"
 
 echo Compiling executable...
-pyinstaller --clean BlueFalcon_OpenVPN_Config_Manager.spec
+pyinstaller --clean "BlueFalcon Windows OpenVPN Manager v2.3.spec"
 
 echo.
 echo ==========================================

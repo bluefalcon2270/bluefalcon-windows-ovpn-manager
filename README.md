@@ -1,11 +1,12 @@
 <div align="center">
 
-# 🦅 BlueFalcon OpenVPN Config Manager
+# 🦅 BlueFalcon Windows OpenVPN Manager
 
 **A beautifully designed, dark-mode GUI to manage and update OpenVPN `.ovpn` configuration files.**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-[![Version](https://img.shields.io/badge/Version-v2.2-007AFF?style=for-the-badge)](#)
+![Version](https://img.shields.io/badge/Version-v2.3-007AFF?style=flat-square)
+[![Suite](https://img.shields.io/badge/Part%20of-BlueFalcon%20Windows%20Suite-0ea5e9?style=flat-square)](https://github.com/bluefalcon2270/bluefalcon-windows-suite)
 [![Language](https://img.shields.io/badge/Written%20in-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 

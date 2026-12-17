@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='BlueFalcon_OpenVPN_Config_Manager_v2.2',
+    name='BlueFalcon_Windows_OpenVPN_Manager_v2.3',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
